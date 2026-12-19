@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Omar Mohammed | Competitive Programmer</title>
+<meta name="claude:search" content="Personal portfolio website of Omar Mohammed, a competitive programmer and two-time ACPC finalist. Visitors browse achievements, coaching and problem-setting experience, skills and links to coding profiles. Dark, modern developer-portfolio look.">
+<meta name="description" content="Omar Mohammed — Competitive Programmer, two-time ACPC Finalist, and ICPC Problem Solving Coach.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b1020;--card:#111a2b;--tx:#eef2ff;--mu:#9ba8c0;--ac:#40d6c3;--bd:rgba(255,255,255,.08);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:Manrope,Arial,sans-serif;line-height:1.65;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.mono,.eyebrow,.label,.kick{font-family:"DM Mono",monospace;letter-spacing:1.5px;font-size:11px;color:var(--ac)}
+.top{max-width:1100px;margin:auto;height:76px;padding:0 24px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--bd)}
+.brand{font-weight:800;letter-spacing:2px}.brand b{color:var(--ac)}
+nav{display:flex;gap:26px;font-size:13px;color:#aab4ca;align-items:center}nav a:hover{color:var(--ac)}
+.nc{border:1px solid rgba(64,214,195,.5);padding:8px 14px;border-radius:6px;color:var(--ac)}
+.sec{max-width:1100px;margin:auto;padding:96px 24px}
+.hero{min-height:620px;display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:center}
+.dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--ac);box-shadow:0 0 12px var(--ac);margin-right:9px}
+h1{font-size:clamp(54px,8vw,92px);line-height:1;letter-spacing:-4px;margin:10px 0 16px;font-weight:800}
+.g{background:linear-gradient(100deg,#f4f7ff 5%,var(--ac) 95%);-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{font-size:clamp(32px,5vw,50px);line-height:1.12;letter-spacing:-1.5px;margin:0 0 36px;font-weight:800}
+.role{font-size:18px;font-weight:600;color:#d8e0ef;margin:0 0 14px}.hero p.t{color:var(--mu);max-width:500px;font-size:15px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0}.tags span,.chips span{border:1px solid rgba(255,255,255,.14);padding:5px 10px;border-radius:4px;font:11px "DM Mono",monospace;color:#bdc9dc}
+.btn{display:inline-block;padding:12px 18px;border-radius:6px;font-size:13px;font-weight:700;background:var(--ac);color:#07121d}
+.code{background:#111a2e;border:1px solid rgba(128,161,196,.25);border-radius:12px;box-shadow:0 25px 80px #020611;transform:rotate(-3deg);overflow:hidden}
+.code .bar{padding:12px 16px;border-bottom:1px solid var(--bd);font:11px "DM Mono",monospace;color:#7585a2}
+.code pre{margin:0;padding:18px 22px;font:13px/2 "DM Mono",monospace;color:#d8e2f2;overflow-x:auto}
+.p{color:#c6a0ff}.bl{color:#73b9ff}.gr{color:#55d6ad}.or{color:#ffbd7a}.cm{color:#7c8da9}
+.ab{display:grid;grid-template-columns:1fr 1fr;gap:70px}.lead{font-size:22px;line-height:1.5;color:#dce5f5;margin:0}.ab p{color:var(--mu);font-size:14px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:24px;padding-top:18px;border-top:1px solid var(--bd)}.facts b{display:block;font-size:13px}.facts small{color:#8795ae;font-size:11px}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:8px;padding:26px;transition:.25s}.card:hover{border-color:rgba(64,214,195,.4);transform:translateY(-3px)}
+.card.f{background:linear-gradient(130deg,#142a39,#111a2b 70%);border-color:rgba(64,214,195,.27)}
+.card h3{font-size:18px;margin:8px 0}.card p{font-size:13px;color:var(--mu);margin:0}
+.tl{border-left:1px solid rgba(64,214,195,.3);margin-left:8px;padding-left:30px;display:grid;gap:32px}
+.ti{position:relative;max-width:760px}.ti::before{content:"";position:absolute;left:-37px;top:4px;width:11px;height:11px;border:2px solid var(--ac);background:var(--bg);border-radius:50%}
+.ti h3{font-size:18px;margin:6px 0 0}.ti h4{font-size:13px;color:var(--ac);font-weight:600;margin:2px 0}.ti p{font-size:13px;color:var(--mu);margin:8px 0 12px}
+.chips{display:flex;gap:7px;flex-wrap:wrap}
+.sl{display:flex;gap:9px;flex-wrap:wrap;margin-top:16px}.sl span{background:#1a2740;border:1px solid var(--bd);padding:8px 11px;border-radius:4px;font-size:12px;color:#c4cee0}
+.pf{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.pf a{display:flex;align-items:center;gap:14px;padding:15px;background:var(--card);border:1px solid var(--bd);border-radius:6px;transition:.2s}.pf a:hover{border-color:var(--ac);transform:translateX(3px)}
+.pf b{width:36px;height:36px;display:grid;place-items:center;background:#1c3042;color:var(--ac);border-radius:6px;font:12px "DM Mono",monospace}
+.pf strong,.pf small{display:block}.pf strong{font-size:13px}.pf small{font-size:11px;color:#8998b1}
+.cb{padding:44px;background:linear-gradient(120deg,#142b3a,#111a2b);border:1px solid rgba(64,214,195,.2);border-radius:10px;display:grid;grid-template-columns:1.2fr .8fr;gap:34px;align-items:end}
+.cb h2{margin:10px 0}.cb p{color:var(--mu);font-size:13px}.cl{display:grid;gap:12px}.cl a{font-size:13px;border-bottom:1px solid rgba(255,255,255,.12);padding-bottom:10px;overflow-wrap:anywhere}.cl a:hover{color:var(--ac)}
+footer{max-width:1100px;margin:auto;padding:24px;border-top:1px solid var(--bd);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font:11px "DM Mono",monospace;color:#7786a0}
+@media(max-width:760px){nav a:not(.nc){display:none}.sec{padding:70px 20px}.hero,.ab,.grid2,.pf,.cb{grid-template-columns:1fr}.ab{gap:24px}h1{letter-spacing:-3px}.cb{padding:26px 20px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top"><a class="brand" href="#home">OM<b>.</b></a><nav><a href="#about">About</a><a href="#achievements">Achievements</a><a href="#certificates">Certificates</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#profiles">Profiles</a><a class="nc" href="#contact">Contact ↗</a></nav></header>
+<main>
+<section class="sec hero" id="home">
+<div><div class="eyebrow"><span class="dot"></span>OPEN TO OPPORTUNITIES</div>
+<h1>Omar<br><span class="g">Mohammed.</span></h1>
+<p class="role">Competitive Programmer · Problem Solving Coach</p>
+<p class="t">I enjoy turning challenging problems into clear solutions, building strong algorithmic thinking, and helping others grow through competitive programming.</p>
+<div class="tags"><span>2× ACPC Finalist</span><span>ICPC Coach</span><span>.NET Developer</span></div>
+<a class="btn" href="#achievements">Explore my work ↗</a></div>
+<div class="code"><div class="bar">problem.cpp</div><pre><span class="cm">// Think. Solve. Optimize.</span>
+<span class="p">while</span> (problem) {
+  <span class="bl">analyze</span>();
+  <span class="gr">solve</span>();
+  <span class="or">optimize</span>();
+}
+<span class="p">return</span> success;</pre></div>
+</section>
+
+<section class="sec" id="about"><div class="label">01 / ABOUT</div><h2>Curiosity drives<br><span class="g">every solution.</span></h2>
+<div class="ab"><p class="lead">I’m a Computer Science student at Minia University with a strong focus on competitive programming, algorithms, and problem-solving education.</p>
+<div><p>My experience includes competing in collegiate programming contests, setting and testing problems, and mentoring students in data structures and algorithms. I also have a software development background with C# and .NET.</p><p>I value clear thinking, continuous learning, teamwork, and sharing knowledge with the programming community.</p>
+<div class="facts"><div><b>Minia University</b><small>Bachelor of Computer Science · Expected 2027</small></div><div><b>Primary focus</b><small>Algorithms &amp; Competitive Programming</small></div></div></div></div></section>
+
+<section class="sec" id="achievements"><div class="label">02 / HIGHLIGHTS</div><h2>Milestones &amp; <span class="g">recognition.</span></h2>
+<div class="grid2">
+<article class="card f"><div class="kick">COMPETITIVE PROGRAMMING</div><h3>Two-Time ACPC Finalist</h3><p>Qualified for the Arab &amp; African Collegiate Programming Championship in two consecutive seasons, representing Minia University.</p></article>
+<article class="card"><div class="kick">PROBLEM SETTING</div><h3>ACPC Kickoff 2024</h3><p>Problem Setter &amp; Tester for the ICPC ACPC Kickoff Online Individual Contest.</p></article>
+<article class="card"><div class="kick">CONTEST TESTING</div><h3>ICPC Ethiopian CPC 2024</h3><p>Contributed as a Problem Tester, reviewing statements, reference solutions, and edge cases.</p></article>
+<article class="card"><div class="kick">ONLINE JUDGES</div><h3>3,000+ Problems Solved</h3><p>Algorithmic practice across competitive programming platforms and online judges.</p></article>
+</div></section>
+
+<section class="sec" id="certificates"><div class="label">CERTIFICATES</div><h2>Official <span class="g">certificates.</span></h2>
+<div class="grid2">
+<article class="card f"><div class="kick">DEC 11–15, 2026</div><h3>ICPC Africa &amp; Arab Collegiate Programming Championship 2026</h3><p>Participant, representing Minia University.</p></article>
+<article class="card f"><div class="kick">DEC 12–16, 2025</div><h3>ICPC Africa &amp; Arab Collegiate Programming Championship 2025</h3><p>Participant, representing Minia University.</p></article>
+<article class="card"><div class="kick">AUG 23, 2026 · AUG 9, 2025</div><h3>ICPC Egyptian Collegiate Programming Contest</h3><p>Participant, representing Minia University. 2026 and 2025 editions.</p></article>
+<article class="card"><div class="kick">2023 · 2025 · 2026</div><h3>ICPC ECPC Qualifications</h3><p>Participant, representing Minia University. Day 10 (2023), Day 7 (2025), Day 7 (2026).</p></article>
+<article class="card"><div class="kick">APR 25–26, 2025</div><h3>ICPC ACPC Kickoff Online Individual Contest 2025</h3><p>Participant, representing Minia University.</p></article>
+<article class="card"><div class="kick">JUN 13–14, 2024 · STAFF</div><h3>ICPC ACPC Kickoff 2024</h3><p>Problem Setter &amp; Tester for the ICPC ACPC Kickoff Online Individual Contest.</p></article>
+<article class="card"><div class="kick">OCT 28–29, 2024 · STAFF</div><h3>ICPC Ethiopian Collegiate Programming Contest 2024</h3><p>Tester for the ICPC Ethiopian Collegiate Programming Contest.</p></article>
+</div></section>
+
+<section class="sec" id="experience"><div class="label">03 / EXPERIENCE</div><h2>Where I <span class="g">contribute.</span></h2>
+<div class="tl">
+<article class="ti"><div class="kick">COACHING &amp; MENTORSHIP</div><h3>ICPC Problem Solving Coach &amp; Trainer</h3><h4>Minia University</h4><p>Mentor students in competitive programming, data structures, algorithms, and problem-solving techniques. Deliver structured training sessions and problem discussions.</p><div class="chips"><span>Algorithms</span><span>Data Structures</span><span>Mentorship</span></div></article>
+<article class="ti"><div class="kick">PROBLEM SETTING · 2024</div><h3>Problem Setter &amp; Tester</h3><h4>ICPC ACPC Kickoff Online Individual Contest</h4><p>Designed programming problems, prepared test cases, checked solution complexity, and helped calibrate problem difficulty.</p><div class="chips"><span>Problem Design</span><span>Test Generation</span><span>Editorials</span></div></article>
+<article class="ti"><div class="kick">CONTEST TESTING · 2024</div><h3>Problem Tester</h3><h4>ICPC Ethiopian Collegiate Programming Contest</h4><p>Reviewed problem statements and reference solutions, checked edge cases, and helped validate contest constraints.</p><div class="chips"><span>Testing</span><span>Validation</span><span>Edge Cases</span></div></article>
+<article class="ti"><div class="kick">MENTORSHIP · JAN–FEB 2023</div><h3>Competitive Programming Mentor</h3><h4>ICPC Assiut Winter Camp</h4><p>Guided participants through problem-solving workshops, contest strategies, and editorial discussions.</p><div class="chips"><span>Problem Solving</span><span>Contest Strategy</span></div></article>
+<article class="ti"><div class="kick">SOFTWARE ENGINEERING TRAINING</div><h3>Software Engineering Trainee</h3><h4>Orange Digital Center · Digital HUB</h4><p>Training exposure to SDLC, OOP, Git/GitHub, SQL and database design, Django, Angular, and software development practices.</p><div class="chips"><span>OOP</span><span>SQL</span><span>Git</span><span>Django</span><span>Angular</span></div></article>
+</div></section>
+
+<section class="sec" id="skills"><div class="label">04 / TOOLKIT</div><h2>Tools of the <span class="g">trade.</span></h2>
+<div class="grid2">
+<div class="card"><h3>Core Expertise</h3><div class="sl"><span>Data Structures</span><span>Algorithms</span><span>Graph Theory</span><span>Dynamic Programming</span><span>Greedy Algorithms</span><span>Number Theory</span><span>Problem Setting</span><span>Contest Testing</span></div></div>
+<div class="card"><h3>Languages &amp; Development</h3><div class="sl"><span>C++</span><span>C#</span><span>Python</span><span>Java</span><span>SQL</span><span>.NET / ASP.NET Core</span><span>SQL Server</span><span>Git &amp; GitHub</span></div></div>
+</div></section>
+
+<section class="sec" id="profiles"><div class="label">05 / FIND ME ONLINE</div><h2>Let’s connect<br><span class="g">and compete.</span></h2>
+<div class="pf">
+<a href="https://codeforces.com/profile/Omar_Hamdon" target="_blank" rel="noreferrer"><b>CF</b><span><strong>Codeforces</strong><small>Omar_Hamdon</small></span></a>
+<a href="https://vjudge.net/user/omar_moohamed" target="_blank" rel="noreferrer"><b>VJ</b><span><strong>VJudge</strong><small>omar_moohamed</small></span></a>
+<a href="https://atcoder.jp/users/omar_hamdon" target="_blank" rel="noreferrer"><b>At</b><span><strong>AtCoder</strong><small>omar_hamdon</small></span></a>
+<a href="https://www.codechef.com/users/omarhamdon" target="_blank" rel="noreferrer"><b>CC</b><span><strong>CodeChef</strong><small>omarhamdon</small></span></a>
+<a href="https://github.com/OmarHamdon" target="_blank" rel="noreferrer"><b>GH</b><span><strong>GitHub</strong><small>OmarHamdon</small></span></a>
+<a href="https://www.linkedin.com/in/omar-mohammed-660263308/" target="_blank" rel="noreferrer"><b>in</b><span><strong>LinkedIn</strong><small>Omar Mohammed</small></span></a>
+</div></section>
+
+<section class="sec" id="contact"><div class="label">06 / CONTACT</div>
+<div class="cb"><div><div class="eyebrow">HAVE A CHALLENGE IN MIND?</div><h2>Let’s build<br><span class="g">something meaningful.</span></h2><p>Open to opportunities, collaboration, and conversations around competitive programming and software development.</p></div>
+<div class="cl"><a href="mailto:abohamdon4420047@gmail.com">abohamdon4420047@gmail.com ↗</a><a href="https://www.linkedin.com/in/omar-mohammed-660263308/" target="_blank" rel="noreferrer">Connect on LinkedIn ↗</a></div></div></section>
+</main>
+<footer><span>© <span id="y"></span> Omar Mohammed</span><a href="#home">BACK TO TOP ↑</a></footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>
